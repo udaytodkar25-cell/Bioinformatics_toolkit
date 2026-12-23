@@ -61,10 +61,8 @@ def Translation(sequence):
              'TAC': 'Y', 'TAT': 'Y', 'TAA': '_', 'TAG': '_',
              'TGC': 'C', 'TGT': 'C', 'TGA': '_', 'TGG': 'W',
              }
-    proteins = ""
-    for i in range(0, len(triplets)):
-        if triplets[i] in genes:
-            proteins = proteins + genes[triplets[i]]
+    proteins = []
+    proteins = "".join(genes[nucs] for nucs in triplets)
     print(proteins)
 
 
